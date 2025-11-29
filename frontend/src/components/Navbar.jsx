@@ -31,7 +31,7 @@ const Navbar = () => {
                 <div className="container mx-auto flex justify-between items-center h-full px-4">
                     <Link to="/" className="flex items-center h-full">
                         <img
-                            src="/assets/logo.png"
+                            src="/assets/sma.jpg"
                             alt="Logo"
                             className="h-full w-auto"
                         />

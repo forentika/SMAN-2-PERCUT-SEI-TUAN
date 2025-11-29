@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no" name="viewport">
-  <title>@yield('title') | SMAN 1 Parmaksian</title>
+  <title>@yield('title') | SMAN 2 PERCUT SEI TUAN</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>

@@ -32,6 +32,23 @@ class LoginController extends Controller
     }
 
     /**
+     * Log the user out of the application and redirect to login page.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @return \Illuminate\Http\Response
+     */
+    public function logout(Request $request)
+    {
+        $this->guard()->logout();
+
+        $request->session()->invalidate();
+
+        $request->session()->regenerateToken();
+
+        return redirect()->route('login');
+    }
+
+    /**
      * Override the default login method to provide a custom login attempt.
      */
     public function login(Request $request)

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <script src="https://cdn.tailwindcss.com"></script>
-  <title>E-LEARNING SMAN 1 PARMAKSIAN</title>
+  <title>E-LEARNING SMAN 2 PERCUT SEI TUAN</title>
   <style>
     /* Main container styling */
     .main-container {
@@ -144,9 +144,9 @@
         <!-- Login Section -->
         <div class="slider-panel">
           <div class="form-panel gradient-panel">
-            <img src="assets/logo.png" alt="Logo" class="w-20 mb-4">
+            <img src="assets/sman.jpg" alt="Logo" class="w-20 mb-4">
             <h2 class="text-xl font-bold">E-LEARNING</h2>
-            <h3 class="text-lg">SMAN 1 PARMAKSIAN</h3>
+            <h3 class="text-lg">SMAN 2 PERCUT SEI TUAN</h3>
           </div>
           <div class="form-panel">
             <h2 class="text-3xl font-bold mb-6">LOGIN</h2> <!-- Increased font size -->
