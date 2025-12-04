@@ -22,6 +22,8 @@ const Navbar = () => {
         setIsOpen(!isOpen);
     };
 
+    const backendUrl = import.meta?.env?.VITE_BACKEND_URL || 'http://127.0.0.1:8000';
+
     return (
         <>
             <nav
@@ -80,7 +82,7 @@ const Navbar = () => {
                             ))}
                             {/* Tombol Login */}
                             <a
-                                href="/login"
+                                href={`${backendUrl}/login`}
                                 className="block text-white py-2 px-4 rounded-lg border border-yellow-400 hover:bg-yellow-400 hover:text-black transition-all duration-300"
                             >
                                 LOGIN

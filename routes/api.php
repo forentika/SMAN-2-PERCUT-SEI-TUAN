@@ -33,7 +33,7 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 });
 
 
-Route::get('heroes', [HeroController::class, 'index']);
+Route::get('heroes', [HeroController::class, 'apiGet']);
 Route::get('/news', [NewsController::class, 'index']);
 Route::get('/news/{id}', [NewsController::class, 'show']);
 Route::get('/about', [AboutController::class, 'apiGet']);
